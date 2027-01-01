@@ -30,3 +30,8 @@ The 2023 notebook oversampled the minority class **before** the train/test split
 - No external validation cohort.
 - Batch effects between source studies are not modelled. If samples come from several studies, split by study.
 - Research code only, not for clinical use.
+
+## Project history
+
+- **November 2023:** first notebook comparing classifiers.
+- **January 2027:** leakage-safe pipeline with tests.
